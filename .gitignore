@@ -1,0 +1,73 @@
+# MATLAB/Simulink Cache & Build Artifacts
+slprj/
+*.slxc
+*.mex*
+*.asv
+*.mlappinstall
+
+# Generated/Compiled Files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+
+# MATLAB Temporary Files
+*.mat~
+*.m~
+
+# Simulink Cache
+modeladvisor/
+**/@*  # Simulink class cache
+*.AutoSave
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+*.lnk
+ehthumbs.db
+*.cmd
+*.bat
+
+# IDE & Editor
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+*~
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# OS Temporary
+*~
+*.tmp
+Thumbs.db
+.DS_Store
+Untitled*
+
+# Project-specific - Only keep essential trained agents
+# trainedDQNAgent.mat and DDPG_H2RES_TrainedAgent.mat should be committed
+# Remove old/backup .mat files if they accumulate
