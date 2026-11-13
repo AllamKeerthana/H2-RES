@@ -209,7 +209,15 @@ Edit `create_ddpg_agent.m` or `create_dqn_agent.m`
 
 ## 🌐 Interactive Dashboard
 
-**Web-based UI** built with **Streamlit** for visualizing and interacting with the H2-RES scheduling system.
+The Streamlit dashboard is available in [`dashboard/`](./dashboard/).
+
+Run it locally:
+
+```bash
+cd dashboard
+pip install -r requirements.txt
+streamlit run dashboard.py
+```
 
 **Features**:
 - Real-time visualization of wind, solar, load, battery SOC, and hydrogen storage
